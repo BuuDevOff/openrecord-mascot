@@ -1,0 +1,34 @@
+{
+  "title": "OR Mascot",
+  "author": "BuuDevOff",
+  "description": "A mascot at its desk that types, clicks and plays along with you, and falls asleep when you leave.",
+  "local_description": {
+    "fr-FR": "Une mascotte à son bureau qui tape, clique et joue avec vous, et s'endort quand vous partez."
+  },
+  "logo": "https://github.com/BuuDevOff/openrecord-mascot/releases/download/v1.0.0/logo.png",
+  "banner": "https://github.com/BuuDevOff/openrecord-mascot/releases/download/v1.0.0/banner.png",
+  "image": [
+    {
+      "url": "https://github.com/BuuDevOff/openrecord-mascot/releases/download/v1.0.0/flicker.png",
+      "alt": "Twelve poses of Flicker, a violet moth: at rest, typing, on the mouse, with a gamepad, laughing, blinking and asleep."
+    },
+    {
+      "url": "https://github.com/BuuDevOff/openrecord-mascot/releases/download/v1.0.0/reel.png",
+      "alt": "The same twelve poses with Reel, a small tape recorder whose reels are its eyes."
+    },
+    {
+      "url": "https://github.com/BuuDevOff/openrecord-mascot/releases/download/v1.0.0/colors.png",
+      "alt": "Six mascots, each with other colors for the body, the details and the desk."
+    }
+  ],
+  "contact": "contact@openrecord.studio",
+  "file": "openrecord-mascot.orplugin",
+  "category": "widget",
+  "tags": ["mascot", "keyboard", "mouse", "gamepad", "skins"],
+  "details": "Add the source to a scene: the mascot follows your keyboard, your mouse and your gamepad.\n\n- Two mascots: Flicker the moth and Reel the tape recorder\n- Your own colors, speed, size, and which hand answers which side\n- Skins of your own, from a zip of transparent pictures\n- It rests, blinks and falls asleep\n\nYour keys are never kept, written or sent: the plugin only counts them for the left and the right side. Nothing is drawn while the mascot is still.",
+  "local_details": {
+    "fr-FR": "Ajoutez la source à une scène : la mascotte suit votre clavier, votre souris et votre manette.\n\n- Deux mascottes : Flicker le papillon de nuit et Reel le magnétophone\n- Vos couleurs, la vitesse, la taille, et quelle main répond à quel côté\n- Vos propres skins, depuis un zip d'images transparentes\n- Elle se repose, cligne des yeux et s'endort\n\nVos touches ne sont jamais gardées, écrites ni envoyées : le plugin les compte seulement, à gauche et à droite. Rien n'est dessiné tant que la mascotte ne bouge pas."
+  },
+  "news": "First version.",
+  "local_news": { "fr-FR": "Première version." }
+}
