@@ -65,9 +65,9 @@ part was not measured.
 - A skin is chosen as one zip file. PNG skins keep their own colors.
 - The keys of the numeric keypad and the arrows count as the right side, on
   every keyboard.
-- Not tried yet: the plugin inside OpenRecord with a real keyboard, mouse and
-  gamepad, and on Linux and macOS. The tests start the program and speak to it
-  as OpenRecord does, with made-up inputs.
+- Not tried yet: a real keyboard, mouse and gamepad, and Linux and macOS. On
+  Windows the plugin was installed and run by OpenRecord's own plugin host, with
+  made-up keys, its pause and a skin from a zip.
 
 ## Build
 
