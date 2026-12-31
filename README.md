@@ -17,7 +17,7 @@ yours, takes a gamepad when you take one, and falls asleep when you leave.
 
 ## Install
 
-You need a version of OpenRecord with the host API 0.1.4.
+Needs an OpenRecord version after 1.0.0-beta.1 (host API 0.1.4).
 
 Open the `.orplugin` file from the Marketplace of OpenRecord, or add it with the
 `or` command, install it and turn it on. In Production choose **Add source >
