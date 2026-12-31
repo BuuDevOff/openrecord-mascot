@@ -446,7 +446,12 @@ fn trimmed(sprite: Sprite) -> Option<Sprite> {
         let Some(first) = row.as_chunks::<4>().0.iter().position(filled) else {
             continue;
         };
-        let last = row.as_chunks::<4>().0.iter().rposition(filled).unwrap_or(first);
+        let last = row
+            .as_chunks::<4>()
+            .0
+            .iter()
+            .rposition(filled)
+            .unwrap_or(first);
         (left, right) = (left.min(first as u32), right.max(last as u32 + 1));
         (top, bottom) = (top.min(y), y + 1);
     }

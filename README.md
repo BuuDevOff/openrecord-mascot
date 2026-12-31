@@ -42,15 +42,16 @@ processor time in all. While it moves, for one picture:
 
 | Size | Time to draw, Flicker | Time to draw, Reel | Memory of the program |
 |---|---|---|---|
-| Small, 400 x 300 | 0.8 ms | 0.5 ms | 2.7 MiB |
-| Medium, 600 x 450 | 1.5 ms | 1.0 ms | 4.8 MiB |
-| Large, 1200 x 900 | 6.3 ms | 3.1 ms | 15.3 MiB |
+| Small, 400 x 300 | 0.8 to 1.0 ms | 0.5 ms | 2.7 MiB |
+| Medium, 600 x 450 | 1.5 to 2.3 ms | 0.9 to 1.0 ms | 4.9 MiB |
+| Large, 1200 x 900 | 6.3 to 7.2 ms | 3.1 to 3.8 ms | 15.7 MiB |
 
-Mean of 1,200 pictures of a mascot that types and moves its mouse without a
-stop, one thread, release build, Windows 11, 2026-12-31, on a computer that was
-building other programs at the same time. The memory is what the program holds
-for itself with Flicker, once 7,800 pictures were asked for. OpenRecord then takes the picture
-over a pipe and draws it in the scene: that part was not measured.
+Means of two runs of 1,200 pictures, of a mascot that types and moves its mouse
+without a stop: one thread, release build, Windows 11, 2026-12-31, on a computer
+that was building other programs at the same time. The memory is what the
+program holds for itself with Flicker, once 7,800 pictures were asked for.
+OpenRecord then takes the picture over a pipe and draws it in the scene: that
+part was not measured.
 
 ## Limits
 
